@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="UH Database Cleaner - Solusi pembersihan data efisien dan siap pakai untuk skala UMKM.">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="UH Database Cleaner">
+    <meta property="og:description" content="Solusi pembersihan data efisien untuk UMKM.">
+    <meta property="og:type" content="website">
+
+    <title>UH Database Cleaner - Pembersihan Data UMKM</title>
+</head>
+<body>
+    <header>
+        <img src="logo_database_cleaner.png" alt="Logo UH Database Cleaner">
+        <h1>UH Database Cleaner</h1>
+    </header>
+
+    <nav id="menu">
+        <ul>
+            <li><a href="#tentang">Apa Itu Database Cleaner</a></li>
+            <li><a href="#solusi">Siapa Yang Butuh</a></li>
+            <li><a href="#pesan">Pesan Disini</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Section 1: Tentang -->
+        <section id="tentang">
+            <h2>All In One Database Tool</h2>
+            <article>
+                <h3>Solusi Pembersihan Data Terintegrasi</h3>
+                <p>Database Cleaner adalah software all-in-one siap pakai untuk kebutuhan UMKM yang telah mengekspansi bisnis dan memerlukan pembersihan data sesegera mungkin.</p>
+                
+                <figure>
+                    <img src="database_acid_porto.jpeg" alt="Diagram arsitektur sistem pendukung transaksi ACID pada DB Cleaner">
+                    <figcaption>ACID Support For DB Cleaner (<time datetime="2026-08-26">26 Agustus 2026</time>)</figcaption>
+                </figure>
+            </article>
+        </section>
+
+        <!-- Section 2: Solusi & Aside -->
+        <section id="solusi">
+            <h2>Solusi Pembersihan Data</h2>
+            <article>
+                <h3>Keamanan dan Efisiensi Data</h3>
+                <p>Kami menyediakan solusi untuk bisnis yang memiliki retensi data besar yang belum diolah, serta memastikan proses pembersihan data tidak mengganggu siklus operasional yang berjalan.</p>
+            </article>
+            
+            <aside>
+                <p><strong>Catatan:</strong> Dengan Database Cleaner, pembersihan data terjamin berjalan cepat, aman, dan efisien.</p>
+            </aside>
+        </section>
+
+        <!-- Section 3: Formulir Interaktif -->
+        <section id="pesan">
+            <h2>Pesan Disini</h2>
+            <form action="#" method="POST" class="form-container">
+    <div class="form-group">
+        <label for="nama">Nama Lengkap</label>
+        <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda">
+    </div>
+
+    <div class="form-group">
+        <label for="email">Email Bisnis</label>
+        <input type="email" id="email" name="email" required placeholder="nama@perusahaan.com">
+    </div>
+
+    <div class="form-group">
+        <label for="tgl_eksekusi">Rencana Tanggal Pembersihan</label>
+        <input type="date" id="tgl_eksekusi" name="tgl_eksekusi" required>
+    </div>
+
+    <div class="form-group">
+        <label for="skala">Skala Data: <output id="skala_val">10</output> GB</label>
+        <input 
+            type="range" 
+            id="skala" 
+            name="skala" 
+            min="1" 
+            max="1000" 
+            value="10" 
+            oninput="document.getElementById('skala_val').value = this.value"
+        >
+    </div>
+
+    <div class="form-group">
+        <button type="submit" class="btn-primary">Kirim Pesanan</button>
+    </div>
+</form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 UHTC. All rights reserved.</p>
+    </footer>
+</body>
+</html>
