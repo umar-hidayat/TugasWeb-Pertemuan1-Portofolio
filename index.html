@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="UH Database Cleaner - Solusi pembersihan data efisien dan siap pakai untuk skala UMKM.">
     
+    <!-- Open Graph Meta Tags -->
     <meta property="og:title" content="UH Database Cleaner">
     <meta property="og:description" content="Solusi pembersihan data efisien untuk UMKM.">
     <meta property="og:type" content="website">
@@ -53,42 +54,89 @@
             </aside>
         </section>
 
-        <!-- Section 3: Formulir Interaktif -->
+        <!-- Section 3: Formulir Interaktif Modern -->
         <section id="pesan">
             <h2>Pesan Disini</h2>
             <form action="#" method="POST" class="form-container">
-    <div class="form-group">
-        <label for="nama">Nama Lengkap</label>
-        <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda">
-    </div>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap / Client</label>
+                    <input type="text" id="nama" name="nama" required placeholder="Masukkan nama Anda">
+                </div>
 
-    <div class="form-group">
-        <label for="email">Email Bisnis</label>
-        <input type="email" id="email" name="email" required placeholder="nama@perusahaan.com">
-    </div>
+                <div class="form-group">
+                    <label for="email">Email Bisnis</label>
+                    <input type="email" id="email" name="email" required placeholder="nama@perusahaan.com">
+                </div>
 
-    <div class="form-group">
-        <label for="tgl_eksekusi">Rencana Tanggal Pembersihan</label>
-        <input type="date" id="tgl_eksekusi" name="tgl_eksekusi" required>
-    </div>
+                <!-- Target DBMS -->
+                <div class="form-group">
+                    <label for="db_engine">Database Engine</label>
+                    <select id="db_engine" name="db_engine" required>
+                        <option value="">-- Pilih Engine --</option>
+                        <option value="postgresql">PostgreSQL</option>
+                        <option value="mysql">MySQL / MariaDB</option>
+                        <option value="sqlserver">SQL Server</option>
+                        <option value="mongodb">MongoDB</option>
+                    </select>
+                </div>
 
-    <div class="form-group">
-        <label for="skala">Skala Data: <output id="skala_val">10</output> GB</label>
-        <input 
-            type="range" 
-            id="skala" 
-            name="skala" 
-            min="1" 
-            max="1000" 
-            value="10" 
-            oninput="document.getElementById('skala_val').value = this.value"
-        >
-    </div>
+                <!-- Environment Status -->
+                <div class="form-group">
+                    <label>Target Environment</label>
+                    <div>
+                        <input type="radio" id="env_prod" name="environment" value="production" required>
+                        <label for="env_prod">Production</label>
+                        
+                        <input type="radio" id="env_staging" name="environment" value="staging">
+                        <label for="env_staging">Staging / Development</label>
+                    </div>
+                </div>
 
-    <div class="form-group">
-        <button type="submit" class="btn-primary">Kirim Pesanan</button>
-    </div>
-</form>
+                <!-- Maintenance Window Schedule -->
+                <div class="form-group">
+                    <label for="tgl_eksekusi">Jadwal Maintenance Window</label>
+                    <input type="date" id="tgl_eksekusi" name="tgl_eksekusi" required>
+                </div>
+
+                <!-- Scope Breakdown Table -->
+                <div class="form-group">
+                    <span class="table-label">Skala Data &amp; Scope Pembersihan</span>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Pilih</th>
+                                <th>Ukuran DB</th>
+                                <th>Cakupan Operasi</th>
+                                <th>SLA Estimasi</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="radio" id="skala_small" name="skala_paket" value="small" checked required></td>
+                                <td><label for="skala_small">&lt; 50 GB</label></td>
+                                <td>Deduplication &amp; Index Rebuild</td>
+                                <td>&lt; 2 Jam</td>
+                            </tr>
+                            <tr>
+                                <td><input type="radio" id="skala_medium" name="skala_paket" value="medium"></td>
+                                <td><label for="skala_medium">50 - 500 GB</label></td>
+                                <td>Partitioning, Vacuuming &amp; Orphan Cleanup</td>
+                                <td>2 - 6 Jam</td>
+                            </tr>
+                            <tr>
+                                <td><input type="radio" id="skala_enterprise" name="skala_paket" value="enterprise"></td>
+                                <td><label for="skala_enterprise">&gt; 500 GB</label></td>
+                                <td>Cluster Optimization &amp; Purging Strategy</td>
+                                <td>Kustom / Window Maintenance</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn-primary">Kirim Spesifikasi Kebutuhan</button>
+                </div>
+            </form>
         </section>
     </main>
 
